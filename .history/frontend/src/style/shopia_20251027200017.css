@@ -1,0 +1,1523 @@
+body {
+    padding: 0;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+.container{
+    width: 1200px;
+    background: white;
+}
+
+/* /--top bar--/ */
+.top-bar {
+    position: relative;
+    width: 1200px;
+    height: 40px;
+    background-color: #f2f2f2;
+}
+
+/* top left content*/
+.top-bar .left {
+    position: absolute;
+    left: 20px;
+    top: 40%;
+    transform: translateY(-50);
+    font-size: 11px;
+    color: #393939;
+    font-weight: 400;
+    font-family: "Lato";
+}
+
+/* /top call icon/ */
+.top-bar .left i {
+    margin-left: 30px;
+    margin-right: 20px;
+}
+
+/* /top right content/ */
+.top-bar .right {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.top-bar .right a {
+    text-decoration: none;
+    margin: 0 10px;
+    font-family: 'Lato';
+    font-weight: 400;
+    line-height: 18px;
+    font-size: 11px;
+    color: #393939;
+    margin-left: 25px;
+}
+
+/* add separators (|)*/
+.top-bar .right a:not(:last-child)::after {
+    content: "|";
+    margin-left: 26px;
+    color: #393939;
+    font-weight: 400;
+    font-size: 11px;
+}
+
+/* /-- main header--/ */
+.navbar {
+    width: 1200px;
+    height: 150px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+}
+
+/* left nav bar*/
+.nav-left {
+    display: flex;
+    gap: 27px;
+    list-style: none;
+    margin-top: 25px;
+    margin-left: 15px;
+}
+
+.nav-left li a {
+    text-decoration: none;
+    color: #000000;
+    font-style: italic;
+    font-size: 18px;
+    line-height: 18px;
+    /* font-weight: 400; */
+    font-family: "Playfair Display";
+}
+
+/* logo img */
+#shopialogo {
+    position: absolute;
+    left: 51%;
+    transform: translateX(-50%);
+    line-height: 18px;
+    top: 40px;
+}
+
+/* Social icon navbar */
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+.social-navbar {
+    position: absolute;
+    /* top: 42px; */
+    right: 160px;
+    display: flex;
+    gap: 20px;
+}
+
+.social-navbar a {
+    width: 31px;
+    height: 31px;
+    border: 2px solid #d9bf8f;
+    border-radius: 50%;
+    font-size: 18px;
+    text-decoration: none;
+    color: #d9bf8f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.currency {
+    width: 90px;
+    height: 35px;
+    background-color: #000000;
+    border: 1px solid #fffcfc;
+    background-color: black;
+    color: white;
+    font-size: 12px;
+    line-height: 18px;
+    text-align: center;
+    font-family: "Lato";
+    font-weight: 700;
+    margin-right: 25px;
+    margin-top: 25px;
+}
+
+/* /-- image section --/ */
+.imgsec {
+    position: relative;
+    width: 1200px;
+    height: 691px;
+}
+
+#main-img {
+    position: absolute;
+    width: 1200px;
+    height: 691px;
+    background-size: cover;
+}
+
+/* /--content box--/ */
+.outerborder {
+    position: absolute;
+    top: 135px;
+    left: 487px;
+    width: 235px;
+    height: 235px;
+    border: 3px solid white;
+    /* background: transparent; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.innerborder {
+    top: 149px;
+    left: 596px;
+    opacity: 0.5;
+    width: 220px;
+    height: 220px;
+    background-color: rgba(217, 191, 143, 0);
+    border: 2px solid #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner-ctn {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    /* background: red; */
+    text-align: center;
+}
+
+.inner-ctn h3 {
+    position: relative;
+    top: 15px;
+    font-size: 20px;
+    line-height: 12px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+    text-align: center;
+}
+
+.inner-ctn h1 {
+    position: relative;
+    top: 20px;
+    font-size: 45px;
+    line-height: 12px;
+    color: #000000;
+    font-weight: 700;
+    font-family: "Lato";
+    text-align: center;
+}
+
+
+/* /--horizontal line--/ */
+.upto {
+    position: relative;
+    text-align: center;
+    /* background: green; */
+    width: 100%;
+    margin: 20px 0;
+}
+
+.upto h2 {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: bold;
+    position: relative;
+    z-index: 1;
+    color: white;
+    top: 10px;
+}
+
+/* /left line/ */
+.upto::before {
+    content: "";
+    position: absolute;
+    top: 70%;
+    left: 21px;
+    width: 25%;
+    height: 1px;
+    background: rgb(207, 206, 206);
+    transform: translateY(-50);
+    /* opacity: 1; */
+}
+
+/* right line */
+.upto::after {
+    content: "";
+    position: absolute;
+    top: 70%;
+    right: 21px;
+    width: 25%;
+    height: 1px;
+    background: rgb(207, 206, 206);
+    transform: translateY(-50%);
+}
+
+#hr1{
+    width: 50px;
+    color: white;
+    background: white;
+    position: absolute;
+    left: 165px;
+    top: 24px;
+}
+
+#hr2{
+    width: 50px;
+    color: white;
+    background: white;
+    position: absolute;
+    left: 32px;
+    top: 24px;
+}
+
+#off{
+    position: relative;
+    top: 0px;
+    left: -25px;
+    font-size: 35px;
+    line-height: 12px;
+    color: black;
+    font-weight: 700;
+    font-family: "Lato";
+    text-align: center;
+}
+
+/* /--shop-now btn--/ */
+.shop-now {
+    position: absolute;
+    top: 420px;
+    left: 515px;
+    width: 189px;
+    height: 53px;
+    background: #f09d66;
+    border: none;
+    color: white;
+    font-size: 24px;
+    line-height: 18px;
+    font-weight: 700;
+    font-family: "Lato";
+    text-align: center;
+}
+
+/* /-- diamond on img sec at bottom--/ */
+.diamond-icn{
+    position: absolute;
+    left: -35px;   
+}
+
+#img1{
+    position: absolute;
+    top: 645px;
+    left: 600px;
+}
+
+#img2{
+    position: absolute;
+    top: 645px;
+    left: 625px;
+}
+
+#img3{
+    position: absolute;
+    top: 645px;
+    left: 650px;
+}
+
+#img4{
+    position: absolute;
+    top: 645px;
+    left: 675px;
+}
+
+
+/* /-- offer tags with icons and txt  --/ */
+.banner {
+    position: relative;
+    width: 1200px;
+}
+
+.box-left {
+    position: absolute;
+    top: 70px;
+    left: 40px;
+    width: 350px;
+    height: 100px;
+    /* background: yellow; */
+}
+
+.tag1 {
+    width: 350px;
+    height: 100px;
+    background-size: cover;
+    position: relative;
+}
+
+.plane {
+    position: absolute;
+    top: 30px;
+    left: 35px;
+}
+
+.box-left h2 {
+    position: absolute;
+    top: 10px;
+    left: 100px;
+    font-size: 26px;
+    line-height: 18px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+    text-align: center;
+}
+
+#txt1 {
+    position: absolute;
+    top: 60px;
+    left: 100px;
+    font-size: 17px;
+    line-height: 18px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Lato";
+    text-align: center;
+}
+
+.box-mid {
+    position: absolute;
+    width: 400px;
+    height: 100px;
+    /* background: yellow; */
+    top: 70px;
+    left: 405px;
+}
+
+.tag2 {
+    width: 400px;
+    height: 100px;
+    background-image: cover;
+    position: relative;
+}
+
+.timer {
+    position: absolute;
+    top: 30px;
+    left: 50px;
+}
+
+.box-mid h2 {
+    position: absolute;
+    top: 10px;
+    left: 110px;
+    font-size: 26px;
+    line-height: 18px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+    text-align: center;
+}
+
+#txt2 {
+    position: absolute;
+    top: 60px;
+    left: 110px;
+    font-size: 17px;
+    line-height: 18px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Lato";
+    text-align: center;
+}
+
+.box-right {
+    position: absolute;
+    top: 70px;
+    right: 27px;
+    width: 350px;
+    height: 100px;
+    /* background: yellow; */
+}
+
+.tag3 {
+    width: 350px;
+    height: 100px;
+    background-size: cover;
+    position: relative;
+}
+
+.wheel {
+    position: absolute;
+    top: 30px;
+    left: 50px;
+}
+
+.box-right h2 {
+    position: absolute;
+    top: 10px;
+    left: 120px;
+    font-size: 26px;
+    line-height: 18px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+    text-align: center;
+}
+
+#txt3 {
+    position: absolute;
+    top: 60px;
+    left: 120px;
+    font-size: 17px;
+    line-height: 18px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Lato";
+    text-align: center;
+}
+
+/* main section heading*/
+.main-head {
+    position: absolute;
+    top: 200px;
+    width: 1200px;
+    height: 50px;
+    /* background: green; */
+}
+
+#mainhr1 {
+    position: absolute;
+    top: 20px;
+    left: 40px;
+    width: 350px;
+    height: 1px;
+    background-color: #eaeaea;
+    border: none;
+}
+
+#mainhr2 {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 350px;
+    height: 1px;
+    background-color: #eaeaea;
+    border: none;
+}
+
+#mainicon1 {
+    position: absolute;
+    top: 20px;
+    left: 434px;
+}
+
+#mainicon2 {
+    position: absolute;
+    top: 20px;
+    right: 420px;
+}
+
+#mainh2 {
+    position: absolute;
+    left: 520px;
+    font-size: 30px;
+    line-height: 10px;
+    color: #000000;
+    font-weight: 700;
+    font-style: italic;
+    font-family: "Playfair Display";
+}
+
+/* /-- main img section --/ */
+.main-imgsec {
+    position: relative;
+    top: 2810px;
+    width: 1200px;
+    height: 933px;
+    /* background: yellow; */
+}
+
+/* /-- left imgs --/ */
+.shoeimg {
+    position: absolute;
+    top: 10px;
+    left: 50px;
+    width: 300px;
+    height: 295px;
+    /* border: 1px black solid; */
+}
+
+#shoe {
+    position: relative;
+    width: 300px;
+    height: 295px;
+    background-size: cover;
+}
+
+#shoeshw {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    width: 260px;
+    height: 250px;
+    background-size: cover;
+}
+
+#plus1{
+   position: absolute;
+   top: 147px;
+   left: 120px;
+}
+
+#plus2{
+   position: absolute;
+   top: 120px;
+   left: 149px;
+
+}
+
+#shopnowbtn {
+    position: absolute;
+    top: 220px;
+    left: 100px;
+    width: 85px;
+    height: 40px;
+    background: orange;
+    font-size: 12px;
+    line-height: 29px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+    text-align: center;
+    border: none;
+}
+
+.braceleteimg {
+    position: absolute;
+    left: 50px;
+    top: 332px;
+    width: 300px;
+    height: 295px;
+    /* border: 1px green solid; */
+}
+
+#brace{
+    width: 300px;
+    height: 295px;
+    background-size: cover;
+}
+
+#brd1{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 265px;
+    height: 265px;
+}
+
+/* /-- mid img --/ */
+.midimg {
+    position: absolute;
+    top: 10px;
+    left: 405px;
+    width: 400px;
+    height: 705px;
+    /* border: 1px orange solid; */
+}
+
+#mid{
+   width: 400px;
+   height: 618px;
+   background-size: cover;
+}
+
+#brd2{
+    position: absolute;
+    top: 20px;
+    right: 21px;
+    width: 355px;
+    height: 578px;
+}
+
+/* /-- right imgs --/ */
+.offimg {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    width: 300px;
+    height: 295px;
+    /* border: black solid 1px; */
+}
+
+#off{
+    width: 300px;
+    height: 295px;
+    background-size: cover;
+}
+
+#offbrd{
+    position: absolute;
+    width: 265px;
+    height: 265px;
+    top: 14px;
+    right: 43px;
+}
+
+.purseimg {
+    position: absolute;
+    top: 330px;
+    right: 40px;
+    width: 300px;
+    height: 295px;
+    /* border: green solid 1px; */
+}
+
+#purse{
+    width: 300px;
+    height: 295px;
+    background-size: cover;
+}
+
+#pursebrd{
+    width: 265px;
+    height: 265px;
+    top: 14px;
+    right: 15px;
+    position: absolute;
+}
+
+/* General Body and Layout */
+.container {
+    width: 1200px;
+    background-color: white;
+}
+
+/* Section Titles with Diamonds */
+.collection {
+    position: relative;
+    top: 15px;
+    width: 1200px;
+    height: 100px;
+    /* background: green; */
+}
+
+#hr3 {
+    position: absolute;
+    top: 62px;
+    left: 20px;
+    width: 350px;
+    height: 1px;
+    background-color: #eaeaea;
+    border: none;
+}
+
+#hr4 {
+    position: absolute;
+    top: 62px;
+    right: 20px;
+    width: 320px;
+    height: 1px;
+    background: #eaeaea;
+    border: none;
+}
+
+.section-title {
+    position: absolute;
+    text-align: center;
+    font-family: "Playfair Display";
+    font-style: italic;
+    font-weight: 700;
+    font-size: 30px;
+    top: 20px;
+    left: 350px;
+}
+
+.section-title::before,
+.section-title::after {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-color: #d4a761;
+    transform: rotate(45deg);
+    margin: 0 60px;
+    vertical-align: middle;
+}
+
+.cards {
+    position: relative;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1150px;
+    height: 770px;
+    /* background: yellow; */
+    border: #eaeaea 0.1px solid;
+}
+
+.carda {
+    position: relative;
+    top: 24px;
+    left: 20px;
+    width: 1115px;
+    height: 350px;
+}
+
+.card1 {
+    position: absolute;
+    top: 0;
+    left: 0px;
+    width: 265px;
+    height: 347px;
+}
+
+#cdimg1 {
+    width: 265px;
+    height: 347px;
+    background-size: cover;
+}
+
+.card2 {
+    position: absolute;
+    top: 0;
+    left: 280px;
+    width: 265px;
+    height: 347px;
+}
+
+#cdimg2 {
+    background-size: cover;
+    width: 265px;
+    height: 347px;
+}
+
+.card3 {
+    position: absolute;
+    top: 0;
+    left: 563px;
+    width: 265px;
+    height: 347px;
+}
+
+#cdimg3 {
+    background-size: cover;
+    width: 265px;
+    height: 347px;
+}
+
+.card4 {
+    position: absolute;
+    top: 0;
+    left: 845px;
+    width: 265px;
+    height: 347px;
+}
+
+#cdimg4 {
+    background-size: cover;
+    width: 265px;
+    height: 347px;
+}
+
+.cardb {
+    position: absolute;
+    top: 387px;
+    left: 20px;
+    margin-top: 8px;
+    width: 1115px;
+    height: 350px;
+}
+
+.card5 {
+    position: absolute;
+    top: 0;
+    left: 0px;
+    width: 265px;
+    height: 347px;
+}
+
+#cdimg5 {
+    background-size: cover;
+    width: 265px;
+    height: 347px;
+}
+
+.card6 {
+    position: absolute;
+    top: 0;
+    left: 280px;
+    width: 265px;
+    height: 347px;
+}
+
+#cdimg6 {
+    background-size: cover;
+    width: 265px;
+    height: 347px;
+}
+
+.card7 {
+    position: absolute;
+    top: 0;
+    left: 563px;
+    width: 265px;
+    height: 347px;
+}
+
+#cdimg7 {
+    background-size: cover;
+    width: 265px;
+    height: 347px;
+}
+
+.card8 {
+    position: absolute;
+    top: 0;
+    left: 845px;
+    width: 265px;
+    height: 347px;
+}
+
+#cdimg8 {
+    background-size: cover;
+    width: 265px;
+    height: 347px;
+}
+
+/* /-- offer and add to card btn --/ */
+.cardbtn{
+    position: absolute;
+    bottom: 0px;
+    left: 65px;
+    border: none;
+    width: 120px;
+    height: 40px;
+    background: transparent;
+    font-size: 14px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+    align-content: center;
+}
+
+.cardtags1{
+    width: 160px;
+    height: 40px;
+    position: absolute;
+    bottom: 0px;
+    left: 50px;
+}
+
+.cardtags2{
+    width: 160px;
+    height: 40px;
+    /* background-size: cover; */
+    position: absolute;
+    bottom: 0px;
+    left: 50px;
+}
+
+.discount-logo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #feab12;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 20px;
+    width:50px;
+    height: 50px;
+    text-align: center;
+    align-content: center;
+    font-weight: 700;
+    font-family:"Lato";
+}
+
+/* /-- brand section--/ */
+.brands{
+    position: relative;
+    top: 80px;
+    width: 1200px;
+    height: 100px;
+    /* background: green; */
+}
+
+.brand-title {
+    position: absolute;
+    text-align: center;
+    font-family: "Playfair Display";
+    font-style: italic;
+    font-weight: 700;
+    font-size: 30px;
+    top: 20px;
+    left: 400px;
+}
+
+.brand-title::before,
+.brand-title::after {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-color: #d4a761;
+    transform: rotate(45deg);
+    margin: 0 60px;
+    vertical-align: middle;
+}
+
+#hr5 {
+    position: relative;
+    top: 70px;
+    right: 395px;
+    width: 370px;
+    height: 1px;
+    background-color: #eaeaea;
+    border: none;
+}
+
+#hr6 {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 370px;
+    height: 1px;
+    background-color: #eaeaea;
+    border: none;
+}
+
+/* /-- logo images of brands --/ */
+.logos{
+    position: relative;
+    top: 120px;
+    left: 40px;
+    width:  1115px;
+    height: 200px;
+    /* background: pink; */
+}
+
+.log1{
+    width: 166px;
+    height: 145px;
+    position: absolute;
+    top: 5px;
+}
+
+.log2{
+    width: 166px;
+    height: 145px;
+    position: absolute;
+    top: 5px;
+    left: 190px;
+}
+
+.log3{
+    width: 166px;
+    height: 145px;
+    position: absolute;
+    top: 5px;
+    left: 380px;
+}
+
+.log4{
+    width: 166px;
+    height: 145px;
+    position: absolute;
+    top: 5px;
+    right: 380px;
+}
+
+.log5{
+    width: 166px;
+    height: 145px;
+    position: absolute;
+    top: 5px;
+    right: 190px;
+}
+
+.log6{
+    width: 166px;
+    height: 145px;
+    position: absolute;
+    top: 5px;
+    right: 0px;
+}
+
+.logimg1{
+    position: absolute;
+    left: 10px;
+    top: 20px;
+}
+
+.logimg2{
+    position: absolute;
+    left: 20px;
+    top: 30px;
+}
+
+.logimg3{
+    position: absolute;
+    top: 30px;
+    left: 10px;
+}
+
+.logimg4{
+    position: absolute;
+    top: 30px;
+    left: 10px;
+}
+
+.logimg5{
+    top: 40px;
+    left: 30px;
+    position: absolute;
+}
+
+.logimg6{
+    position: absolute;
+    top: 40px;
+    left: 5px;
+}
+
+.main-footer {
+    width: 1200px;
+    background-color: white;
+}
+
+/* /-- customer container --/ */
+.customers {
+    position: relative;
+    top: 80px;
+    width: 1200px;
+    height: 100px;
+}
+
+#hr9 {
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    width: 350px;
+    height: 1px;
+    border: none;
+    background-color: #eaeaea;
+}
+
+#hr10 {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 350px;
+    height: 1px;
+    border: none;
+    background: #eaeaea;
+}
+
+.customer-title {
+    position: absolute;
+    text-align: center;
+    font-family: "Playfair Display";
+    font-style: italic;
+    font-weight: 700;
+    font-size: 30px;
+    top: 20px;
+    left: 380px;
+}
+
+.customer-title::before,
+.customer-title::after {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background-color: #d4a761;
+    transform: rotate(45deg);
+    margin: 0 60px;
+    vertical-align: middle;
+}
+
+/*-- review container -- */
+.review {
+   top: 150px;
+    width: 1200px;
+    height: 390px;
+    position: relative;
+}
+
+#footimg1 {
+    width: 1200px;
+    height: 390px;
+    background-size: cover;
+}
+
+.review1 {
+    position: absolute;
+    top: 60px;
+    left: 250px;
+    width: 300px;
+    height: 300px;
+}
+
+.review2 {
+    position: absolute;
+    top: 60px;
+    right: 250px;
+    width: 300px;
+    height: 300px;
+}
+
+#footgirl {
+    position: absolute;
+    top: 35px;
+    left: 10px;
+}
+
+#footboy {
+    position: absolute;
+    top: 35px;
+    right: 10px;
+}
+
+/*-- content on the customer -- */
+#footh5 {
+    position: absolute;
+    top: 40px;
+    left: 0px;
+    font-size: 16px;
+    line-height: 25px;
+    color: #ffffff;
+    font-weight: 400;
+    font-style: italic;
+    font-family: "Playfair Display";
+}
+
+#footh3 {
+    position: absolute;
+    left: 0px;
+    bottom: 50px;
+    font-size: 26px;
+    color: #000000;
+    font-weight: 700;
+    font-style: italic;
+    font-family: "Playfair Display";
+}
+
+#footh6 {
+    position: absolute;
+    left: 0;
+    bottom: 6px;
+    font-size: 14px;
+    line-height: 30px;
+    color: #7f7e7e;
+    font-weight: 700;
+    font-family: "Lato";
+}
+
+#footh7 {
+    position: absolute;
+    top: 40px;
+    right: 0px;
+    font-size: 16px;
+    line-height: 25px;
+    color: #ffffff;
+    font-weight: 400;
+    font-style: italic;
+    font-family: "Playfair Display";
+    text-align: right;
+}
+
+#footh8 {
+    position: absolute;
+    bottom: 50px;
+    right: 0px;
+    font-size: 26px;
+    color: #000000;
+    font-weight: 700;
+    font-style: italic;
+    font-family: "Playfair Display";
+    text-align: left;
+}
+
+#footh9{
+    position: absolute;
+    bottom: 6px;
+    right: 0px;
+    font-size: 14px;
+    line-height: 30px;
+    color: #7f7e7e;
+    font-weight: 700;
+    font-family: "Lato";
+    text-align: left;
+}
+
+/* /-- end footer conatiner --/ */
+.endfooter {
+    position: relative;
+    width: 1200px;
+    height: 700px;
+    background: rgb(30, 30, 30);
+    top: 150px;
+
+}
+
+/* /-- footer section --/ */
+.footer-section {
+    position: absolute;
+    top: 0px;
+}
+
+/* /-- footer heading --/ */
+.endh1 {
+    position: absolute;
+    left: 80px;
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+}
+
+.endh2 {
+    position: absolute;
+    left: 290px;
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+}
+
+.endh3 {
+    position: absolute;
+    left: 530px;
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+}
+
+.endh4 {
+    position: absolute;
+    left: 840px;
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+}
+
+/* /-- list details --/ */
+.ul1 {
+    position: absolute;
+    top: 50px;
+    left: 40px;
+}
+
+.ul1 li {
+    list-style: none;
+}
+
+.ul1 li a {
+    text-decoration: none;
+    font-size: 10px;
+    font-size: 16px;
+    line-height: 27px;
+    color: #5e5d5d;
+    font-weight: 700;
+    font-family: "Lato";
+}
+
+.ul2 {
+    position: absolute;
+    top: 50px;
+    left: 250px;
+}
+
+.ul2 li {
+    list-style: none;
+}
+
+.ul2 li a {
+    text-decoration: none;
+    color: #5e5d5d;
+    font-size: 10px;
+    font-size: 16px;
+    line-height: 27px;
+    font-weight: 700;
+    font-family: "Lato";
+}
+
+.ul3 {
+    position: absolute;
+    top: 50px;
+    left: 490px;
+}
+
+.ul3 li {
+    list-style: none;
+}
+
+.ul3 li a {
+    text-decoration: none;
+    color: #5e5d5d;
+    font-size: 10px;
+    font-size: 16px;
+    line-height: 27px;
+    font-weight: 700;
+    font-family: "Lato";
+}
+
+/* /-- stay connected part --/ */
+.social-icons {
+    margin-left: 840px;
+    margin-top: 80px;
+}
+
+.newsletter {
+    position: relative;
+}
+
+p {
+    margin-left: 840px;
+    margin-top: 50px;
+    font-size: 16px;
+    /* line-height: 30px; */
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Lato";
+}
+
+/* /-- input with btn --/ */
+.inbtn {
+    position: relative;
+    width: 300px;
+}
+
+.inbtn input {
+    width: 250px;
+    padding: 12px 70px 12px 12px;
+    /* space for button */
+    box-sizing: border-box;
+    border: 1px solid #3f3d3d;
+    background-color: transparent;
+    margin-left: 840px;
+    margin-top: 30px;
+}
+
+.inbtn button {
+    position: absolute;
+    left: 1010px;
+    height: 35px;
+    width: 76px;
+    top: 33px;
+    background: #323030;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* /-- social media icons of footer --/ */
+.social-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background: #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 35px;
+    margin-right: 10px;
+    color: #111;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+/* /-- divider line --/ */
+.divider {
+    position: relative;
+    top: 401px;
+    left: 50px;
+    width: 1100px;
+    height: 1px;
+    background: #363636;
+    /* line color */
+}
+
+.divider::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-top: 7px solid #363636;
+    /* same color as line */
+}
+
+/* /-- partation ctn --/ */
+.lastp {
+    position: absolute;
+    top: 400px;
+    left: -787px;
+    font-size: 11px;
+    line-height: 18px;
+    color: #363636;
+    font-weight: 400;
+    font-family: "Lato";
+}
+
+.drop {
+    width: 50px;
+    height: 40px;
+    background: black;
+    position: absolute;
+    top: 450px;
+    right: 48px;
+    align-content: center;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* /-- last logo --/ */
+.lastlogo {
+    margin-top: 530px;
+    margin-left: 55px;
+}
+
+#lastlog1 {
+    position: absolute;
+    left: 52px;
+}
+
+#lastlog2 {
+    position: absolute;
+    left: 96px;
+    bottom: 158px;
+}
+
+#lastlog3 {
+    position: absolute;
+    left: 144px;
+    bottom: 154px;
+}
+
+#lastlog4 {
+    position: absolute;
+    left: 193px;
+    bottom: 158px;
+}
+
+/* /-- at last strip --/ */
+.strip {
+    width: 1200px;
+    height: 30px;
+    background: black;
+    bottom: 0px;
+    position: absolute;
+}
